@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Ma To-Do List</h1>
+    <form id="form-tache">
+      <input type="text" id="input-tache" placeholder="Nouvelle tâche...">
+      <button type="submit">Ajouter</button>
+    </form>
+    <p id="message-erreur" class="erreur"></p>
+
+    <div id="filtres">
+      <button data-filtre="toutes" class="actif">Toutes</button>
+      <button data-filtre="encours">En cours</button>
+      <button data-filtre="terminees">Terminées</button>
+    </div>
+
+    <ul id="liste-taches"></ul>
+    <p id="compteur"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
